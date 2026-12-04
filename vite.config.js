@@ -1,19 +1,19 @@
 import { defineConfig } from 'vite'
-import { resolve } from 'path'
+import { cpSync } from 'node:fs'
+
+// PDFs live in files/ so links work both when index.html is opened
+// directly and on the deployed site; copy them into the build output.
+const copyFiles = {
+  name: 'copy-files',
+  closeBundle() {
+    cpSync('files', 'dist/files', { recursive: true })
+  }
+}
 
 export default defineConfig({
   base: '/personal_website/',
+  plugins: [copyFiles],
   server: {
     open: true
-  },
-  build: {
-    rollupOptions: {
-      // Build every page, not just index.html
-      input: {
-        main: resolve(__dirname, 'index.html'),
-        writing: resolve(__dirname, 'writing.html'),
-        paper: resolve(__dirname, 'paper.html')
-      }
-    }
   }
 })

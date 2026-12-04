@@ -2,184 +2,112 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Will Adkisson: Math + CS at WashU, undergraduate researcher in Prof. Anima Anandkumar's lab at Caltech working on formal verification and AI for math in Lean 4." />
     <title>Will Adkisson</title>
-    <link rel="stylesheet" href="./src/styles/main.css">
+    <link rel="stylesheet" href="./src/styles/aqua.css" />
+    <link rel="stylesheet" href="./src/styles/site.css" />
   </head>
-  <body>
-    <nav class="main-nav">
-      <div class="nav-container">
-        <a href="index.html" class="nav-link active">About</a>
-        <a href="#research" class="nav-link">Research</a>
-        <a href="#publications" class="nav-link">Publications</a>
-        <a href="#talks" class="nav-link">Talks</a>
-      </div>
-    </nav>
-
-    <main>
-      <section id="about-page" class="page active">
-        <div class="about-me">
-          <h1>Will Adkisson</h1>
-          <p class="intro-text">
-            Math + CS at WashU. I build tools that make AI and numerical software
-            <strong>verified, not merely trusted</strong>, using the Lean 4 theorem prover.
-          </p>
-          <div class="hero-links">
-            <a href="mailto:adkisson@wustl.edu">Email</a>
-            <a href="https://github.com/wadkisson" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://www.linkedin.com/in/william-adkisson" target="_blank" rel="noopener">LinkedIn</a>
-          </div>
-
-          <div class="intro">
-            <h2>About</h2>
-            <p>
-              I'm an undergraduate researcher in Prof. Anima Anandkumar's AI + Science Lab at Caltech
-              (Caltech SURF Fellow, Summer 2026). My work sits where machine learning meets formal
-              verification: verified floating-point arithmetic, neural networks you can prove things about,
-              and tooling that makes AI-assisted theorem proving easy to use.
-            </p>
-            <p>
-              <strong>Interests:</strong> interactive theorem proving, formal verification, verified numerics, deep learning.
-            </p>
-          </div>
-
-          <div class="intro">
-            <h2>Education</h2>
-            <h3>Washington University in St. Louis</h3>
-            <p class="meta">B.S. Mathematics and Computer Science | Expected May 2028 | GPA 3.98 / 4.00</p>
-            <p><strong>Relevant coursework:</strong> Real Analysis I, Topics in Combinatorics, Advanced Linear Algebra,
-              Foundations for Higher Mathematics, Logic and Discrete Math, Data Structures and Algorithms,
-              Object-Oriented Software Development, Statistics and Data Analysis.</p>
-            <p><strong>Directed Reading Program (Fall 2026):</strong> Frame theory, weekly one-on-one with a math PhD mentor.</p>
-          </div>
-
-          <div class="activities" id="research">
-            <h2>Research</h2>
-            <p class="meta">Undergraduate Researcher, Caltech AI + Science Lab (Prof. Anima Anandkumar) | May 2025 to present</p>
-            <div class="activity-grid">
-              <div class="activity-card">
-                <h3>TorchLean</h3>
-                <p>Lean 4 framework for formalizing and verifying neural networks</p>
-                <ul>
-                  <li>Ported TorchLean from CPU-only to a full CUDA GPU backend.</li>
-                  <li>Benchmarked on A100s: training time cut to roughly one third, enabling model scales previously impossible on CPU.</li>
-                </ul>
-                <div class="card-links">
-                  <a href="https://github.com/lean-dojo/TorchLean" target="_blank" rel="noopener">Code</a>
-                  <a href="https://lean-dojo.github.io/TorchLean/" target="_blank" rel="noopener">Docs</a>
-                </div>
-              </div>
-              <div class="activity-card">
-                <h3>FloatLib</h3>
-                <p>Verified arbitrary-precision floating point in Lean 4 (co-first author)</p>
-                <ul>
-                  <li>Covers IEEE binary and decimal formats, posits, and P3109.</li>
-                  <li>Passes 102M+ TestFloat conformance checks with zero differences.</li>
-                </ul>
-                <div class="card-links">
-                  <a href="https://github.com/lean-dojo/FloatLib" target="_blank" rel="noopener">Code</a>
-                  <a href="https://arxiv.org/abs/2609.19352" target="_blank" rel="noopener">Paper</a>
-                </div>
-              </div>
-              <div class="activity-card">
-                <h3>Lean4Code</h3>
-                <p>The first native Lean 4 IDE</p>
-                <ul>
-                  <li>Designed and shipped it for the Caltech AI4Math team.</li>
-                  <li>Unifies LeanDojo, LeanCopilot, and LeanAgent as one-click extensions.</li>
-                  <li>Presented the poster in person at NeurIPS 2025.</li>
-                </ul>
-                <div class="card-links">
-                  <a href="https://github.com/lean-dojo/lean4code" target="_blank" rel="noopener">Code</a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="intro" id="publications">
-            <h2>Publications</h2>
-            <ol class="pub-list">
-              <li>
-                <span class="pub-title">FloatLib: Verified Floating-Point Arithmetic in Lean.</span>
-                R. J. George*, <strong>W. Adkisson</strong>*, A. Anandkumar.
-                <em>arXiv:2609.19352</em>, 2026. (*equal contribution)
-                <a href="https://arxiv.org/abs/2609.19352" target="_blank" rel="noopener">[arXiv]</a>
-                <a href="https://github.com/lean-dojo/FloatLib" target="_blank" rel="noopener">[code]</a>
-              </li>
-              <li>
-                <span class="pub-title">TorchLean: Formalizing Neural Networks in Lean.</span>
-                R. J. George, J. Cruden, <strong>W. Adkisson</strong>, X. Zhong, H. Zhang, A. Anandkumar.
-                <em>ICML 2026 AI for Math Workshop</em> (Spotlight, Honorable Mention).
-                <a href="https://arxiv.org/abs/2602.22631" target="_blank" rel="noopener">[arXiv]</a>
-                <a href="https://icml.cc/virtual/2026/82572" target="_blank" rel="noopener">[ICML]</a>
-                <a href="https://github.com/lean-dojo/TorchLean" target="_blank" rel="noopener">[code]</a>
-              </li>
-              <li>
-                <span class="pub-title">LeanDojo-v2: A Comprehensive Library for AI-Assisted Theorem Proving in Lean.</span>
-                R. Hsiang, <strong>W. Adkisson</strong>, R. J. George, A. Anandkumar.
-                <em>NeurIPS 2025 MATH-AI Workshop</em> (poster, presenter).
-                <a href="https://arxiv.org/abs/2611.09048" target="_blank" rel="noopener">[arXiv]</a>
-                <a href="https://neurips.cc/virtual/2025/131051" target="_blank" rel="noopener">[NeurIPS]</a>
-                <a href="https://github.com/lean-dojo/LeanDojo-v2" target="_blank" rel="noopener">[code]</a>
-              </li>
-            </ol>
-          </div>
-
-          <div class="intro" id="talks">
-            <h2>Talks and Presentations</h2>
-            <ul>
-              <li><strong>LeanDojo-v2 and Lean4Code</strong>, poster, NeurIPS 2025 MATH-AI Workshop (in person)</li>
-              <li><strong>Research talk</strong>, Anandkumar Lab group meeting, Caltech, June 2026</li>
-              <li><strong>SURF final presentation</strong> to Caltech faculty, Caltech, August 2026</li>
-            </ul>
-          </div>
-
-          <div class="intro">
-            <h2>Awards</h2>
-            <ul>
-              <li><strong>Caltech SURF Fellowship</strong> (2026)</li>
-              <li><strong>Honorable Mention</strong>, ICML 2026 AI for Math Workshop, 1 of 5 papers (TorchLean, team)</li>
-              <li><strong>Spotlight Paper</strong>, ICML 2026 AI for Math Workshop (TorchLean, team)</li>
-              <li><strong>AI for Math Fund Award</strong>, Renaissance Philanthropy, funded by XTX Markets (2026, TorchLean, team)</li>
-            </ul>
-          </div>
-
-          <div class="activities">
-            <h2>Projects</h2>
-            <div class="activity-grid">
-              <div class="activity-card">
-                <h3>GPT-2 From Scratch</h3>
-                <p>NumPy + PyTorch</p>
-                <ul>
-                  <li>Implemented a GPT-2 style language model from scratch: tokenizer, attention, and transformer blocks.</li>
-                  <li>Fully open-sourced.</li>
-                </ul>
-                <div class="card-links">
-                  <a href="https://github.com/wadkisson" target="_blank" rel="noopener">GitHub</a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="intro">
-            <h2>Skills</h2>
-            <p><strong>Languages:</strong> Lean 4, Python, C, CUDA, Java</p>
-            <p><strong>Libraries and tools:</strong> PyTorch, Hugging Face, NumPy, OpenCV, Git, LaTeX, Linux/Bash</p>
-          </div>
-
-          <div class="connect">
-            <h2>Get in Touch</h2>
-            <p>Email: <a href="mailto:adkisson@wustl.edu">adkisson@wustl.edu</a></p>
-            <p>LinkedIn: <a href="https://www.linkedin.com/in/william-adkisson" target="_blank" rel="noopener">linkedin.com/in/william-adkisson</a></p>
-            <p>GitHub: <a href="https://github.com/wadkisson" target="_blank" rel="noopener">github.com/wadkisson</a></p>
-          </div>
+  <body class="aqua-era-10-0">
+    <div class="window site-window">
+      <div class="title-bar">
+        <div class="traffic-lights traffic-lights--always-colored" aria-hidden="true">
+          <div class="aqua-light aqua-red"><span class="icon">×</span></div>
+          <div class="aqua-light aqua-yellow"><span class="icon">−</span></div>
+          <div class="aqua-light aqua-green"><span class="icon">+</span></div>
         </div>
-      </section>
-    </main>
+        <div class="title-bar-text">Will Adkisson</div>
+      </div>
 
-    <footer>Last updated November 2026</footer>
-    <script type="module" src="./src/main.js"></script>
+      <main class="window-body page">
+        <header class="intro">
+          <h1>Will Adkisson</h1>
+          <p>Mathematics and Computer Science, Washington University in St. Louis. Undergraduate researcher in Anima Anandkumar's AI + Science Lab at Caltech.</p>
+          <p class="buttons">
+            <a class="aqua-button default" href="mailto:adkisson@wustl.edu"><span>Email</span></a>
+            <a class="aqua-button aqua-button--secondary" href="https://github.com/wadkisson" target="_blank" rel="noopener"><span>GitHub</span></a>
+            <a class="aqua-button aqua-button--secondary" href="https://www.linkedin.com/in/william-adkisson" target="_blank" rel="noopener"><span>LinkedIn</span></a>
+            <a class="aqua-button aqua-button--secondary" href="https://scholar.google.com/citations?user=2S8Ci1UAAAAJ" target="_blank" rel="noopener"><span>Scholar</span></a>
+            <a class="aqua-button aqua-button--secondary" href="files/william-adkisson-cv.pdf" target="_blank" rel="noopener"><span>CV</span></a>
+          </p>
+          <p>My work covers verified floating-point arithmetic, neural networks you can prove things about, and tooling that makes AI-assisted theorem proving easy to use.</p>
+          <p class="muted">Interests: interactive theorem proving, formal verification, verified numerics, deep learning.</p>
+        </header>
+
+        <fieldset id="publications">
+          <legend>Research and Publications</legend>
+          <p>Caltech AI + Science Lab, with Prof. Anima Anandkumar. May 2025 to present; SURF Fellow, summer 2026.</p>
+          <ol class="pubs">
+            <li>
+              <a class="title" href="https://arxiv.org/abs/2609.19352" target="_blank" rel="noopener">FloatLib: Verified Floating-Point Arithmetic in Lean</a>
+              <span class="muted">R. J. George*, <strong>W. Adkisson</strong>*, A. Anandkumar</span>
+              <span class="muted"><em>arXiv:2609.19352, 2026.</em> (*equal contribution)</span>
+              <span class="links"><a href="https://github.com/lean-dojo/FloatLib" target="_blank" rel="noopener">code</a></span>
+            </li>
+            <li>
+              <a class="title" href="https://arxiv.org/abs/2602.22631" target="_blank" rel="noopener">TorchLean: Formalizing Neural Networks in Lean</a>
+              <span class="muted">R. J. George, J. Cruden, <strong>W. Adkisson</strong>, X. Zhong, H. Zhang, A. Anandkumar</span>
+              <span class="muted"><em>ICML 2026 AI for Math Workshop.</em> Spotlight, Honorable Mention.</span>
+              <span class="links"><a href="https://icml.cc/virtual/2026/82572" target="_blank" rel="noopener">ICML</a> · <a href="https://github.com/lean-dojo/TorchLean" target="_blank" rel="noopener">code</a> · <a href="https://lean-dojo.github.io/TorchLean/" target="_blank" rel="noopener">docs</a></span>
+            </li>
+            <li>
+              <a class="title" href="https://arxiv.org/abs/2611.09048" target="_blank" rel="noopener">LeanDojo-v2: A Comprehensive Library for AI-Assisted Theorem Proving in Lean</a>
+              <span class="muted">R. Hsiang, <strong>W. Adkisson</strong>, R. J. George, A. Anandkumar</span>
+              <span class="muted"><em>NeurIPS 2025 MATH-AI Workshop.</em> Poster, presenter.</span>
+              <span class="links"><a href="https://neurips.cc/virtual/2025/131051" target="_blank" rel="noopener">NeurIPS</a> · <a href="https://github.com/lean-dojo/LeanDojo-v2" target="_blank" rel="noopener">code</a></span>
+            </li>
+          </ol>
+        </fieldset>
+
+        <fieldset id="talks">
+          <legend>Talks</legend>
+          <table class="aqua-table">
+            <tbody>
+              <tr><td>Directed Reading Program talk on frame theory, WashU</td><td class="date">Dec 2026</td></tr>
+              <tr><td>SURF final presentation, Caltech</td><td class="date">Aug 2026</td></tr>
+              <tr><td>Research talk, Anandkumar Lab group meeting, Caltech</td><td class="date">Jun 2026</td></tr>
+              <tr><td>LeanDojo-v2 and Lean4Code poster, NeurIPS MATH-AI Workshop</td><td class="date">Dec 2025</td></tr>
+            </tbody>
+          </table>
+        </fieldset>
+
+        <fieldset id="honors">
+          <legend>Honors</legend>
+          <table class="aqua-table">
+            <tbody>
+              <tr><td>Caltech SURF Fellowship</td><td class="date">2026</td></tr>
+              <tr><td>Honorable Mention and Spotlight, ICML AI for Math Workshop (TorchLean)</td><td class="date">2026</td></tr>
+              <tr><td>AI for Math Fund Award, Renaissance Philanthropy (TorchLean)</td><td class="date">2026</td></tr>
+            </tbody>
+          </table>
+        </fieldset>
+
+        <fieldset id="education">
+          <legend>Education</legend>
+          <p><strong>Washington University in St. Louis</strong>, B.S. Mathematics and Computer Science, expected May 2028. GPA 3.98.</p>
+          <p class="muted">Coursework: Real Analysis, Topics in Combinatorics, Advanced Linear Algebra, Foundations for Higher Mathematics, Logic and Discrete Math, Data Structures and Algorithms, Statistics and Data Analysis.</p>
+          <p class="muted">Directed Reading Program, Fall 2026: frame theory, weekly reading group. Gave an end-of-semester talk to math majors and faculty.</p>
+        </fieldset>
+
+        <fieldset id="other">
+          <legend>Other</legend>
+          <p><strong>GPT-2 from scratch</strong> (<a href="https://github.com/wadkisson/AI-Chatbot" target="_blank" rel="noopener">code</a>). Tokenizer, attention, and transformer blocks in NumPy and PyTorch.</p>
+          <p class="muted">Lean 4, Python, C, CUDA, Java. PyTorch, Hugging Face, NumPy, OpenCV, LaTeX.</p>
+        </fieldset>
+
+        <fieldset id="outside">
+          <legend>Outside research</legend>
+          <p>Outside of research, I'm interested in Holocaust history and electronic music.</p>
+          <p class="subhead"><strong>Recent Papers</strong></p>
+          <ul class="papers">
+            <li><a href="files/writing/fred-again-escape-from-spectacle.pdf" target="_blank" rel="noopener">Pull Me Out of This: Fred Again... and EDM's Escape From Spectacle</a></li>
+            <li><a href="files/writing/nazi-propaganda-films-disability.pdf" target="_blank" rel="noopener">An Analysis of Nazi Propaganda Against Disabled People, 1936–1941</a></li>
+          </ul>
+        </fieldset>
+
+        <footer>Last updated December 2026</footer>
+      </main>
+    </div>
   </body>
 </html>

@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Build output (GitHub Actions builds it fresh on deploy)
+dist
